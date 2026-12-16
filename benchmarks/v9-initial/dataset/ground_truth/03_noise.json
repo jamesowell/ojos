@@ -1,0 +1,56 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "03_noise",
+  "difficulty": "hard",
+  "image": "../images/03_noise.png",
+  "size": [
+    140,
+    100
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        30,
+        30,
+        39,
+        39
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        80,
+        30,
+        89,
+        39
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        30,
+        30,
+        39,
+        39
+      ],
+      "component_ids": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        80,
+        30,
+        89,
+        39
+      ],
+      "component_ids": [
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "06_dots_and_strokes",
+  "difficulty": "intermediate",
+  "image": "../images/06_dots_and_strokes.png",
+  "size": [
+    100,
+    80
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        25,
+        20,
+        27,
+        22
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        25,
+        30,
+        34,
+        39
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        65,
+        24,
+        74,
+        33
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        65,
+        38,
+        67,
+        60
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        25,
+        20,
+        34,
+        39
+      ],
+      "component_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        65,
+        24,
+        74,
+        60
+      ],
+      "component_ids": [
+        2,
+        3
+      ]
+    }
+  ]
+}

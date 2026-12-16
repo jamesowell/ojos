@@ -1,0 +1,75 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "11_fragmented_structure",
+  "difficulty": "hard",
+  "image": "../images/11_fragmented_structure.png",
+  "size": [
+    90,
+    80
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        30,
+        23,
+        50
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        25,
+        30,
+        28,
+        50
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        30,
+        30,
+        33,
+        50
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        40,
+        30,
+        43,
+        50
+      ]
+    },
+    {
+      "id": 4,
+      "box": [
+        45,
+        30,
+        48,
+        50
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        30,
+        48,
+        50
+      ],
+      "component_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

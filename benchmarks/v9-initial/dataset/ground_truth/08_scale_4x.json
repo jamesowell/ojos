@@ -1,0 +1,56 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "08_scale_4x",
+  "difficulty": "intermediate",
+  "image": "../images/08_scale_4x.png",
+  "size": [
+    320,
+    200
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        40,
+        40,
+        60,
+        120
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        88,
+        40,
+        108,
+        120
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        40,
+        40,
+        60,
+        120
+      ],
+      "component_ids": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        88,
+        40,
+        108,
+        120
+      ],
+      "component_ids": [
+        1
+      ]
+    }
+  ]
+}

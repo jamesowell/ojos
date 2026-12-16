@@ -46,10 +46,24 @@ The generated report is written to `ojos_output/v9_report.json`.
 ## Repository layout
 
 - `src/ojos/` - V9 implementation and command-line interface
+- `src/ojos/evaluator/` - independent synthetic benchmark and metrics
 - `archive/` - historical V7 and V8 implementations
 - `tests/` - automated tests
 - `examples/` - sample inputs and usage
 - `docs/` - project documentation
+
+## Evaluator
+
+Generate and run the independent synthetic benchmark:
+
+```bash
+ojos-evaluate generate evaluator_data --seed 2026
+ojos-evaluate run evaluator_data --output evaluator_output
+```
+
+See [`docs/evaluator.md`](docs/evaluator.md) for metrics and limitations.
+The initial reproducible report is archived in
+[`benchmarks/v9-initial/report/`](benchmarks/v9-initial/report/).
 
 ## Limitations
 

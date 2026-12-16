@@ -1,0 +1,77 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "04_horizontal_rule",
+  "difficulty": "hard",
+  "image": "../images/04_horizontal_rule.png",
+  "size": [
+    140,
+    100
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        45,
+        29,
+        54
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        35,
+        45,
+        44,
+        54
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        50,
+        45,
+        59,
+        54
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        45,
+        29,
+        54
+      ],
+      "component_ids": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        35,
+        45,
+        44,
+        54
+      ],
+      "component_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        50,
+        45,
+        59,
+        54
+      ],
+      "component_ids": [
+        2
+      ]
+    }
+  ]
+}

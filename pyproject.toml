@@ -17,6 +17,7 @@ dependencies = [
 
 [project.scripts]
 ojos = "ojos.cli:main"
+ojos-evaluate = "ojos.evaluator.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
