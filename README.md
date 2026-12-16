@@ -1,2 +1,57 @@
 # ojos
-Eyes for artificial intelligence, an evolving experiment in Ai vision.
+
+**Ojos** is an experiment in geometric artificial-intelligence vision. It
+analyzes image structure and produces region candidates without OCR, character
+prediction, language models, or CAPTCHA solving.
+
+## Main implementation
+
+The primary implementation is **V9**. It builds connected components from a
+binary image, links nearby components into a region graph, and exports masks,
+overlays, candidate crops, a contact sheet, and a JSON report.
+
+V7 and V8 remain in [`archive/`](archive/) as historical implementations that
+are useful for studying how the project evolved.
+
+## Installation
+
+Requires Python 3.10 or newer.
+
+```bash
+python -m pip install .
+```
+
+For a development installation:
+
+```bash
+python -m pip install -e .
+```
+
+## Usage
+
+Analyze an image and write V9 output files:
+
+```bash
+ojos image.png --out ojos_output
+```
+
+Or run the package module:
+
+```bash
+python -m ojos image.png --out ojos_output
+```
+
+The generated report is written to `ojos_output/v9_report.json`.
+
+## Repository layout
+
+- `src/ojos/` - V9 implementation and command-line interface
+- `archive/` - historical V7 and V8 implementations
+- `tests/` - automated tests
+- `examples/` - sample inputs and usage
+- `docs/` - project documentation
+
+## Limitations
+
+Ojos identifies geometric regions only. It does not verify characters or
+interpret text. Nearby characters may merge and fragmented strokes may split.
