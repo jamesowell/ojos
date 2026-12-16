@@ -145,9 +145,3 @@ def run(input_path, output_dir, h_gap=3, v_gap=2, graph_gap=5, min_area=2):
                            'No OCR or semantic interpretation is performed.']}
     with open(os.path.join(output_dir,'v9_report.json'),'w') as f: json.dump(report,f,indent=2)
     return report
-
-if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('image'); p.add_argument('--out',default='ojos_v9_out')
-    p.add_argument('--h-gap',type=int,default=3); p.add_argument('--v-gap',type=int,default=2)
-    p.add_argument('--graph-gap',type=int,default=5); p.add_argument('--min-area',type=int,default=2)
-    a=p.parse_args(); print(json.dumps(run(a.image,a.out,a.h_gap,a.v_gap,a.graph_gap,a.min_area),indent=2))
