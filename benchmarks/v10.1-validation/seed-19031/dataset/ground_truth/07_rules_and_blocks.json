@@ -1,0 +1,98 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "07_rules_and_blocks",
+  "difficulty": "validation",
+  "image": "../images/07_rules_and_blocks.png",
+  "size": [
+    180,
+    130
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        23,
+        31,
+        42
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        40,
+        23,
+        51,
+        42
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        92,
+        23,
+        103,
+        42
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        112,
+        23,
+        123,
+        42
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        23,
+        31,
+        42
+      ],
+      "component_ids": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        40,
+        23,
+        51,
+        42
+      ],
+      "component_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        92,
+        23,
+        103,
+        42
+      ],
+      "component_ids": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        112,
+        23,
+        123,
+        42
+      ],
+      "component_ids": [
+        3
+      ]
+    }
+  ]
+}

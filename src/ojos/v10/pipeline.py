@@ -7,10 +7,10 @@ import os
 
 from PIL import Image, ImageDraw, ImageOps
 
-from .compatibility import compatibility
+from .compatibility import compatibility, group_compatibility
 from .detection import multiscale_analysis
 from .features import component_features
-from .grouping import build_structural_groups
+from .grouping import build_globally_compatible_groups, build_structural_groups
 from .relations import spatial_relations
 
 
@@ -53,6 +53,21 @@ def render_candidates(mask, groups, output_dir, prefix="v10"):
 
 
 def run(input_path, output_dir, min_area=2):
+    return _run(input_path, output_dir, min_area, version="V10")
+
+
+def run_v10_1(input_path, output_dir, min_area=2):
+    """Run V10.1 using complete-link group compatibility."""
+    return _run(
+        input_path,
+        output_dir,
+        min_area,
+        version="V10.1",
+        global_grouping=True,
+    )
+
+
+def _run(input_path, output_dir, min_area, version, global_grouping=False):
     os.makedirs(output_dir, exist_ok=True)
     image = Image.open(input_path).convert("RGB")
     analysis = multiscale_analysis(image, min_area=min_area)
@@ -64,13 +79,16 @@ def run(input_path, output_dir, min_area=2):
     }
     relations = {}
     compatibility_by_pair = {}
+    group_compatibility_by_pair = {}
     ordered = sorted(range(len(components)), key=lambda index: (components[index]["x"], components[index]["y"]))
     for position, left_index in enumerate(ordered):
         for right_index in ordered[position + 1:]:
             left = components[left_index]
             right = components[right_index]
-            # A pair farther than this bound cannot become a structural edge.
-            if right["x"] - (left["x"] + left["w"]) > 12:
+            if (
+                not global_grouping
+                and right["x"] - (left["x"] + left["w"]) > 12
+            ):
                 break
             pair = tuple(sorted((left_index, right_index)))
             pair_relations = spatial_relations(
@@ -80,19 +98,33 @@ def run(input_path, output_dir, min_area=2):
             compatibility_by_pair[pair] = compatibility(
                 pair_relations, features[left_index], features[right_index]
             )
+            if global_grouping:
+                group_compatibility_by_pair[pair] = group_compatibility(
+                    pair_relations, features[left_index], features[right_index]
+                )
 
-    groups, edges = build_structural_groups(
-        components, relations, compatibility_by_pair
-    )
+    if global_grouping:
+        groups, edges = build_globally_compatible_groups(
+            components,
+            relations,
+            compatibility_by_pair,
+            group_compatibility_by_pair,
+        )
+    else:
+        groups, edges = build_structural_groups(
+            components, relations, compatibility_by_pair
+        )
+
+    prefix = "v10_1" if version == "V10.1" else "v10"
 
     raw = Image.fromarray(analysis["raw_mask"]).save(
-        os.path.join(output_dir, "v10_01_otsu.png")
+        os.path.join(output_dir, f"{prefix}_01_otsu.png")
     )
     Image.fromarray(analysis["analysis_mask"]).save(
-        os.path.join(output_dir, "v10_02_analysis_mask.png")
+        os.path.join(output_dir, f"{prefix}_02_analysis_mask.png")
     )
     Image.fromarray(analysis["rules"]).save(
-        os.path.join(output_dir, "v10_03_detected_rules.png")
+        os.path.join(output_dir, f"{prefix}_03_detected_rules.png")
     )
 
     visual = Image.fromarray(255 - analysis["analysis_mask"]).convert("RGB")
@@ -104,7 +136,7 @@ def run(input_path, output_dir, min_area=2):
             outline=palette[index % len(palette)],
             width=1,
         )
-    visual.save(os.path.join(output_dir, "v10_04_region_groups.png"))
+    visual.save(os.path.join(output_dir, f"{prefix}_04_region_groups.png"))
 
     overlay = image.copy()
     overlay_draw = ImageDraw.Draw(overlay)
@@ -114,12 +146,16 @@ def run(input_path, output_dir, min_area=2):
             outline=(220, 30, 30),
             width=1,
         )
-    overlay.save(os.path.join(output_dir, "v10_05_groups_on_original.png"))
-    render_candidates(analysis["analysis_mask"], groups, output_dir)
+    overlay.save(os.path.join(output_dir, f"{prefix}_05_groups_on_original.png"))
+    render_candidates(analysis["analysis_mask"], groups, output_dir, prefix=prefix)
 
     report = {
-        "version": "V10",
-        "method": "explicit spatial relations and conservative structural grouping",
+        "version": version,
+        "method": (
+            "explicit relations and globally compatible agglomerative grouping"
+            if global_grouping
+            else "explicit spatial relations and conservative structural grouping"
+        ),
         "input": os.path.basename(input_path),
         "input_size": list(image.size),
         "otsu_threshold": analysis["threshold"],
@@ -127,6 +163,8 @@ def run(input_path, output_dir, min_area=2):
             "scales": analysis["scales"],
             "rule_suppression_length": max(12, image.width // 20),
             "min_area": min_area,
+            "min_area_requested": analysis["min_area_requested"],
+            "min_area_effective": analysis["min_area_effective"],
         },
         "component_count": len(components),
         "group_count": len(groups),
@@ -139,6 +177,10 @@ def run(input_path, output_dir, min_area=2):
             {"a": key[0], "b": key[1], **value}
             for key, value in compatibility_by_pair.items()
         ],
+        "group_compatibility": [
+            {"a": key[0], "b": key[1], **value}
+            for key, value in group_compatibility_by_pair.items()
+        ],
         "edges": edges,
         "groups": groups,
         "limitations": [
@@ -147,6 +189,7 @@ def run(input_path, output_dir, min_area=2):
             "Explicit relations may still be ambiguous for visually sparse structures.",
         ],
     }
-    with open(os.path.join(output_dir, "v10_report.json"), "w", encoding="utf-8") as handle:
+    report_name = "v10_1_report.json" if version == "V10.1" else "v10_report.json"
+    with open(os.path.join(output_dir, report_name), "w", encoding="utf-8") as handle:
         json.dump(report, handle, indent=2)
     return report

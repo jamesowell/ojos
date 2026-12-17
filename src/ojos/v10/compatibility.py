@@ -66,3 +66,37 @@ def compatibility(relations: dict, feature_a: dict, feature_b: dict):
         "score": round(float(score), 3),
         "reasons": reasons,
     }
+
+
+def group_compatibility(relations: dict, feature_a: dict, feature_b: dict):
+    """Assess whether two members can coexist in one coherent structure.
+
+    Unlike link compatibility, this check ignores absolute separation so that
+    a chain of fragmented components can remain one group. Scale and axis
+    contradictions are hard vetoes for complete-link clustering.
+    """
+    reasons = []
+    narrow_vertical_continuity = (
+        relations["above_below"] in ("above", "below")
+        and relations["above_below_gap"] <= 10
+        and relations["horizontal_overlap_ratio"] >= 0.75
+        and min(feature_a["width"], feature_b["width"]) <= 3
+    )
+    if relations["scale_ratio"] > 3 and not narrow_vertical_continuity:
+        reasons.append("incompatible_scale")
+
+    horizontal_structure = (
+        relations["vertical_overlap_ratio"] >= 0.5
+        and relations["horizontal_alignment"]
+    )
+    vertical_structure = (
+        relations["horizontal_overlap_ratio"] >= 0.5
+        and (relations["vertical_alignment"] or min(feature_a["width"], feature_b["width"]) <= 3)
+    )
+    if not horizontal_structure and not vertical_structure:
+        reasons.append("incompatible_axis_or_alignment")
+
+    return {
+        "compatible": not reasons,
+        "reasons": reasons,
+    }

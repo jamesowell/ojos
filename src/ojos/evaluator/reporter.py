@@ -129,7 +129,11 @@ def render_error_images(dataset_dir, output_dir, benchmark_results):
             image_path = dataset / "images" / Path(truth["image"]).name
             report_path = (
                 dataset / "_reports" / configuration_name / case["case"]
-                / ("v10_report.json" if "V10" in configuration_name else "v9_report.json")
+                / (
+                    "v10_1_report.json"
+                    if "V10.1" in configuration_name
+                    else ("v10_report.json" if "V10" in configuration_name else "v9_report.json")
+                )
             )
             if not report_path.exists():
                 continue

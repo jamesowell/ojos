@@ -12,6 +12,7 @@ from .reporter import (
     write_text_report,
 )
 from .synthetic_dataset import generate_dataset
+from .validation_dataset import generate_validation_dataset
 
 
 def build_parser():
@@ -23,6 +24,12 @@ def build_parser():
     generate = subcommands.add_parser("generate", help="Generate a synthetic dataset")
     generate.add_argument("output")
     generate.add_argument("--seed", type=int, default=2026)
+
+    generate_validation = subcommands.add_parser(
+        "generate-validation", help="Generate independent validation geometries"
+    )
+    generate_validation.add_argument("output")
+    generate_validation.add_argument("--seed", type=int, required=True)
 
     run = subcommands.add_parser("run", help="Benchmark configurations")
     run.add_argument("dataset")
@@ -39,6 +46,10 @@ def main():
     args = build_parser().parse_args()
     if args.command == "generate":
         dataset = generate_dataset(args.output, seed=args.seed)
+        print(json.dumps({"dataset": str(dataset)}, indent=2))
+        return
+    if args.command == "generate-validation":
+        dataset = generate_validation_dataset(args.output, seed=args.seed)
         print(json.dumps({"dataset": str(dataset)}, indent=2))
         return
 
@@ -63,6 +74,12 @@ def main():
     }, {
         "name": "V10-experimental",
         "adapter": "ojos-v10",
+        "params": {
+            "min_area": args.min_area,
+        },
+    }, {
+        "name": "V10.1-global",
+        "adapter": "ojos-v10.1",
         "params": {
             "min_area": args.min_area,
         },

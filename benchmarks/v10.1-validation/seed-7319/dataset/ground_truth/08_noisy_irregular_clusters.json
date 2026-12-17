@@ -1,0 +1,86 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "08_noisy_irregular_clusters",
+  "difficulty": "validation",
+  "image": "../images/08_noisy_irregular_clusters.png",
+  "size": [
+    170,
+    120
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        21,
+        23,
+        32,
+        36
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        37,
+        27,
+        48,
+        40
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        53,
+        31,
+        64,
+        44
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        97,
+        71,
+        110,
+        84
+      ]
+    },
+    {
+      "id": 4,
+      "box": [
+        116,
+        65,
+        129,
+        78
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        21,
+        23,
+        64,
+        44
+      ],
+      "component_ids": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        97,
+        65,
+        129,
+        84
+      ],
+      "component_ids": [
+        3,
+        4
+      ]
+    }
+  ]
+}

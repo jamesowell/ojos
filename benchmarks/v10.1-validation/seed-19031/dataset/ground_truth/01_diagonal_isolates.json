@@ -1,0 +1,98 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "01_diagonal_isolates",
+  "difficulty": "validation",
+  "image": "../images/01_diagonal_isolates.png",
+  "size": [
+    180,
+    110
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        18,
+        15,
+        30,
+        28
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        55,
+        35,
+        68,
+        48
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        96,
+        58,
+        109,
+        71
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        143,
+        85,
+        157,
+        99
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        18,
+        15,
+        30,
+        28
+      ],
+      "component_ids": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        55,
+        35,
+        68,
+        48
+      ],
+      "component_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        96,
+        58,
+        109,
+        71
+      ],
+      "component_ids": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        143,
+        85,
+        157,
+        99
+      ],
+      "component_ids": [
+        3
+      ]
+    }
+  ]
+}

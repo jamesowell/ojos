@@ -1,0 +1,96 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "04_separated_triplets",
+  "difficulty": "validation",
+  "image": "../images/04_separated_triplets.png",
+  "size": [
+    190,
+    100
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        15,
+        35,
+        23,
+        67
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        26,
+        35,
+        34,
+        67
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        37,
+        35,
+        45,
+        67
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        95,
+        35,
+        103,
+        67
+      ]
+    },
+    {
+      "id": 4,
+      "box": [
+        106,
+        35,
+        114,
+        67
+      ]
+    },
+    {
+      "id": 5,
+      "box": [
+        117,
+        35,
+        125,
+        67
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        15,
+        35,
+        45,
+        67
+      ],
+      "component_ids": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        95,
+        35,
+        125,
+        67
+      ],
+      "component_ids": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

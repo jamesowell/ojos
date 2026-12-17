@@ -9,6 +9,13 @@ import numpy as np
 from PIL import Image
 
 
+def effective_min_area(min_area: int):
+    """Validate the requested floor and apply V10's 4-pixel speckle filter."""
+    if isinstance(min_area, bool) or not isinstance(min_area, int) or min_area < 1:
+        raise ValueError("min_area must be a positive integer")
+    return max(4, min_area)
+
+
 def otsu_mask(image: Image.Image):
     gray = np.array(image.convert("L"))
     threshold, mask = cv2.threshold(
@@ -91,14 +98,14 @@ def box_iou(a: dict, b: dict):
 
 def multiscale_analysis(image: Image.Image, min_area: int = 2):
     """Detect at down/upscale and retain original-coordinate evidence."""
+    effective_area = effective_min_area(min_area)
     original_mask, threshold = otsu_mask(image)
     rule_length = max(12, image.width // 20)
-    effective_min_area = max(4, min_area)
     scale_results = {}
     for scale in (0.5, 1.0, 2.0):
         mask = resized_mask(original_mask, scale)
         analysis_mask, rules = remove_rules(mask, rule_length)
-        components = extract_components(analysis_mask, min_area=effective_min_area)
+        components = extract_components(analysis_mask, min_area=effective_area)
         scale_results[scale] = {
             "mask": analysis_mask,
             "rules": rules,
@@ -124,6 +131,8 @@ def multiscale_analysis(image: Image.Image, min_area: int = 2):
         "rules": original["rules"],
         "threshold": threshold,
         "components": original["components"],
+        "min_area_requested": min_area,
+        "min_area_effective": effective_area,
         "scales": {
             str(scale): len(result["components"])
             for scale, result in scale_results.items()

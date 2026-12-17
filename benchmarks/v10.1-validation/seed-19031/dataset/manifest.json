@@ -1,0 +1,18 @@
+{
+  "schema": "ojos.validation_dataset.v1",
+  "seed": 19031,
+  "case_count": 11,
+  "cases": [
+    "00_staggered_rows",
+    "01_diagonal_isolates",
+    "02_vertical_fragments",
+    "03_slanted_fragments",
+    "04_separated_triplets",
+    "05_dense_grid",
+    "06_mixed_scale_pairs",
+    "07_rules_and_blocks",
+    "08_noisy_irregular_clusters",
+    "09_large_sparse_components",
+    "10_small_fragmented_strokes"
+  ]
+}

@@ -91,3 +91,103 @@ def build_structural_groups(components, relations, compatibility):
         )
     groups.sort(key=lambda group: (group["x0"], group["y0"]))
     return groups, edges
+
+
+def build_globally_compatible_groups(
+    components, relations, compatibility, group_compatibility
+):
+    """Agglomerate supported edges only when every cross-pair remains coherent."""
+    clusters = {index: {index} for index in range(len(components))}
+    root_by_component = {index: index for index in range(len(components))}
+    edges = []
+
+    ordered_edges = sorted(
+        (
+            (key, value)
+            for key, value in compatibility.items()
+            if value["compatible"]
+        ),
+        key=lambda item: (-item[1]["score"], item[0]),
+    )
+
+    def horizontal_run_edge(key):
+        relation = relations[key]
+        left, right = key
+        if not (
+            relation["left_right"] in ("left", "right")
+            and relation["above_below"] == "overlap"
+            and relation["horizontal_alignment"]
+            and components[left]["h"] >= 15
+            and components[right]["h"] >= 15
+        ):
+            return True
+
+        neighbors = {left: 0, right: 0}
+        for candidate_key, candidate in compatibility.items():
+            if not candidate["compatible"]:
+                continue
+            candidate_relation = relations[candidate_key]
+            if not (
+                candidate_relation["left_right"] in ("left", "right")
+                and candidate_relation["above_below"] == "overlap"
+                and candidate_relation["horizontal_alignment"]
+            ):
+                continue
+            for member in neighbors:
+                if member in candidate_key:
+                    neighbors[member] += 1
+        return max(neighbors.values()) >= 2
+
+    for key, pair_compatibility in ordered_edges:
+        left, right = key
+        left_root = root_by_component[left]
+        right_root = root_by_component[right]
+        if left_root == right_root or not horizontal_run_edge(key):
+            continue
+
+        left_cluster = clusters[left_root]
+        right_cluster = clusters[right_root]
+        if any(
+            not group_compatibility.get(tuple(sorted((a, b))), {}).get("compatible", False)
+            for a in left_cluster
+            for b in right_cluster
+        ):
+            continue
+
+        merged = left_cluster | right_cluster
+        new_root = min(merged)
+        old_roots = (left_root, right_root)
+        for old_root in old_roots:
+            clusters.pop(old_root)
+        clusters[new_root] = merged
+        for member in merged:
+            root_by_component[member] = new_root
+        edges.append(
+            {
+                "a": left,
+                "b": right,
+                **relations[key],
+                **pair_compatibility,
+            }
+        )
+
+    groups = []
+    for members in clusters.values():
+        parts = [components[index] for index in sorted(members)]
+        x0 = min(component["x"] for component in parts)
+        y0 = min(component["y"] for component in parts)
+        x1 = max(component["x"] + component["w"] for component in parts)
+        y1 = max(component["y"] + component["h"] for component in parts)
+        groups.append(
+            {
+                "x0": x0,
+                "y0": y0,
+                "x1": x1,
+                "y1": y1,
+                "component_ids": [component["id"] for component in parts],
+                "component_count": len(parts),
+                "area": sum(component["area"] for component in parts),
+            }
+        )
+    groups.sort(key=lambda group: (group["x0"], group["y0"]))
+    return groups, edges

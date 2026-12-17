@@ -1,6 +1,11 @@
 """Independent reproducible evaluation tools for Ojos."""
 
-from .benchmark import benchmark_configurations, benchmark_v9, benchmark_v10
+from .benchmark import (
+    benchmark_configurations,
+    benchmark_v9,
+    benchmark_v10,
+    benchmark_v10_1,
+)
 from .evaluator import evaluate
 from .ground_truth import load_ground_truth
 from .synthetic_dataset import generate_dataset

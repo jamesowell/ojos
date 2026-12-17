@@ -51,6 +51,12 @@ ojos image.png --out ojos_v10_output --engine v10
 
 V10 writes `v10_report.json` and keeps V9 unchanged as the default.
 
+V10.1's global-compatibility grouping is also opt-in:
+
+```bash
+ojos image.png --out ojos_v10_1_output --engine v10.1
+```
+
 ## Repository layout
 
 - `src/ojos/` - V9 implementation and command-line interface

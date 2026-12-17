@@ -1,0 +1,76 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "06_mixed_scale_pairs",
+  "difficulty": "validation",
+  "image": "../images/06_mixed_scale_pairs.png",
+  "size": [
+    160,
+    120
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        26,
+        20,
+        31,
+        25
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        25,
+        32,
+        38,
+        59
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        96,
+        22,
+        109,
+        49
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        101,
+        56,
+        106,
+        61
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        25,
+        20,
+        38,
+        59
+      ],
+      "component_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        96,
+        22,
+        109,
+        61
+      ],
+      "component_ids": [
+        2,
+        3
+      ]
+    }
+  ]
+}

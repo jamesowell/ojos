@@ -33,6 +33,15 @@ def benchmark_v10(dataset_dir):
     }])
 
 
+def benchmark_v10_1(dataset_dir):
+    """Benchmark V10.1's globally compatible structural grouping."""
+    return benchmark_configurations(dataset_dir, [{
+        "name": "V10.1-global",
+        "adapter": "ojos-v10.1",
+        "params": {},
+    }])
+
+
 def _v9_adapter(image_path, output_dir, params):
     from ojos.core import run
 
@@ -51,13 +60,22 @@ def _v10_adapter(image_path, output_dir, params):
     return report, elapsed
 
 
+def _v10_1_adapter(image_path, output_dir, params):
+    from ojos.v10.pipeline import run_v10_1
+
+    started = time.perf_counter()
+    report = run_v10_1(image_path, output_dir, **params)
+    elapsed = time.perf_counter() - started
+    return report, elapsed
+
+
 def _benchmark_configuration(dataset_dir, configuration):
     import json
     from pathlib import Path
 
     dataset_dir = Path(dataset_dir)
     adapter_name = configuration["adapter"]
-    if adapter_name not in ("ojos-v9", "ojos-v10"):
+    if adapter_name not in ("ojos-v9", "ojos-v10", "ojos-v10.1"):
         raise ValueError(f"Unsupported benchmark adapter: {adapter_name}")
 
     with open(dataset_dir / "manifest.json", "r", encoding="utf-8") as handle:
@@ -74,8 +92,12 @@ def _benchmark_configuration(dataset_dir, configuration):
             report, elapsed = _v9_adapter(
                 str(image_path), str(report_dir), configuration["params"]
             )
-        else:
+        elif adapter_name == "ojos-v10":
             report, elapsed = _v10_adapter(
+                str(image_path), str(report_dir), configuration["params"]
+            )
+        else:
+            report, elapsed = _v10_1_adapter(
                 str(image_path), str(report_dir), configuration["params"]
             )
         elapsed_values.append(elapsed)

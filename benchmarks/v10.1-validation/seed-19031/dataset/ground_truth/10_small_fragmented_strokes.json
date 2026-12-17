@@ -1,0 +1,106 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "10_small_fragmented_strokes",
+  "difficulty": "validation",
+  "image": "../images/10_small_fragmented_strokes.png",
+  "size": [
+    150,
+    100
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        19,
+        34,
+        24,
+        55
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        28,
+        34,
+        33,
+        55
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        37,
+        34,
+        42,
+        55
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        46,
+        34,
+        51,
+        55
+      ]
+    },
+    {
+      "id": 4,
+      "box": [
+        93,
+        24,
+        98,
+        45
+      ]
+    },
+    {
+      "id": 5,
+      "box": [
+        102,
+        31,
+        107,
+        52
+      ]
+    },
+    {
+      "id": 6,
+      "box": [
+        111,
+        38,
+        116,
+        59
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        19,
+        34,
+        51,
+        55
+      ],
+      "component_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        93,
+        24,
+        116,
+        59
+      ],
+      "component_ids": [
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

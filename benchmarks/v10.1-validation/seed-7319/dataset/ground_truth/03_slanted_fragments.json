@@ -1,0 +1,65 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "03_slanted_fragments",
+  "difficulty": "validation",
+  "image": "../images/03_slanted_fragments.png",
+  "size": [
+    150,
+    120
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        19,
+        28,
+        34,
+        41
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        38,
+        37,
+        53,
+        50
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        57,
+        46,
+        72,
+        59
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        76,
+        55,
+        91,
+        68
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        19,
+        28,
+        91,
+        68
+      ],
+      "component_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

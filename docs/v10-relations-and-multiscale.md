@@ -1,5 +1,10 @@
 # OJOS V10: spatial relations and multiscale analysis
 
+V10.1 is an experimental follow-up that retains V10's detector and explicit
+relations while changing only structural grouping. See
+[`v10.1-global-grouping.md`](v10.1-global-grouping.md) for the complete-link
+compatibility policy and independent validation results.
+
 ## Architecture
 
 V10 separates the following stages:

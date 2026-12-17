@@ -14,20 +14,22 @@ The seed is recorded in `manifest.json`. The generated directory contains:
 - `images/`: test images
 - `ground_truth/`: expected component and region boxes
 - `manifest.json`: ordered case list
-- `_reports/`: V9 reports written by benchmark runs
+- `_reports/`: per-engine reports written by benchmark runs
 
-## Run V9
+## Run the comparison suite
 
 ```bash
 ojos-evaluate run evaluator_data --output evaluator_output
 ```
 
+The comparison command evaluates V9 default, V9 tight-gap, V10 legacy, and
+V10.1 global-compatibility modes against the same manifest and ground truth.
 Reports are written to:
 
 - `benchmark.json`: complete machine-readable results
 - `benchmark.txt`: readable summary
 - `comparison.md`: Markdown table
-- `images/`: green reference boxes and red V9 boxes
+- `images/`: green reference boxes and red predicted boxes for each mode
 
 ## Metrics
 
@@ -51,3 +53,17 @@ segmentation score. ARI is computed only over matched components, so lost
 components and noise are reported separately by precision/recall. Synthetic
 cases test geometric behavior, not semantic understanding. Do not compare
 different dataset versions or seeds using the same aggregate as a benchmark.
+
+## Independent validation data
+
+The V10.1 validation geometry generator uses a separate command and requires an
+explicit seed:
+
+```bash
+ojos-evaluate generate-validation validation_data --seed 7319
+ojos-evaluate run validation_data --output validation_report
+```
+
+Validation seeds and results are archived separately from development under
+`benchmarks/v10.1-validation/`. Do not use validation results to choose
+thresholds or alter grouping rules.

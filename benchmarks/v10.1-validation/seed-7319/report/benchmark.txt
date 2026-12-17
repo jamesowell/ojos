@@ -1,0 +1,61 @@
+OJOS benchmark report
+
+Configuration: V9-h3-v2-g5
+Cases: 11
+Component precision: 0.556
+Component recall: 0.645
+Region precision: 0.417
+Region recall: 0.500
+Adjusted Rand Index: 0.875
+Incorrect fusions: 0
+Incorrect splits: 1
+Missing components: 16
+Noise components: 76
+Missing regions: 11
+Noise regions: 75
+Elapsed seconds: 0.090227
+
+Configuration: V9-optimized-tight-gap
+Cases: 11
+Component precision: 0.556
+Component recall: 0.645
+Region precision: 0.143
+Region recall: 0.182
+Adjusted Rand Index: 0.375
+Incorrect fusions: 0
+Incorrect splits: 8
+Missing components: 16
+Noise components: 76
+Missing regions: 18
+Noise regions: 102
+Elapsed seconds: 0.073123
+
+Configuration: V10-experimental
+Cases: 11
+Component precision: 1.000
+Component recall: 1.000
+Region precision: 0.523
+Region recall: 0.591
+Adjusted Rand Index: 0.518
+Incorrect fusions: 0
+Incorrect splits: 9
+Missing components: 0
+Noise components: 0
+Missing regions: 7
+Noise regions: 22
+Elapsed seconds: 0.076648
+
+Configuration: V10.1-global
+Cases: 11
+Component precision: 1.000
+Component recall: 1.000
+Region precision: 0.523
+Region recall: 0.591
+Adjusted Rand Index: 0.518
+Incorrect fusions: 0
+Incorrect splits: 9
+Missing components: 0
+Noise components: 0
+Missing regions: 7
+Noise regions: 22
+Elapsed seconds: 0.075379

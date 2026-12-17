@@ -1,0 +1,65 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "02_vertical_fragments",
+  "difficulty": "validation",
+  "image": "../images/02_vertical_fragments.png",
+  "size": [
+    120,
+    140
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        40,
+        15,
+        51,
+        35
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        40,
+        39,
+        51,
+        59
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        40,
+        63,
+        51,
+        83
+      ]
+    },
+    {
+      "id": 3,
+      "box": [
+        40,
+        87,
+        51,
+        107
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        40,
+        15,
+        51,
+        107
+      ],
+      "component_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}
