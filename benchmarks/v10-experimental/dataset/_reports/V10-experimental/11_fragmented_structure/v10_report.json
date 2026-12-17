@@ -1,0 +1,437 @@
+{
+  "version": "V10",
+  "method": "explicit spatial relations and conservative structural grouping",
+  "input": "11_fragmented_structure.png",
+  "input_size": [
+    90,
+    80
+  ],
+  "otsu_threshold": 0.0,
+  "detection": {
+    "scales": {
+      "0.5": 2,
+      "1.0": 5,
+      "2.0": 5
+    },
+    "rule_suppression_length": 12,
+    "min_area": 2
+  },
+  "component_count": 5,
+  "group_count": 1,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 20,
+      "y": 30,
+      "w": 4,
+      "h": 21,
+      "area": 84,
+      "cx": 21.5,
+      "cy": 40.0,
+      "multiscale_support": [
+        2.0
+      ]
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 25,
+      "y": 30,
+      "w": 4,
+      "h": 21,
+      "area": 84,
+      "cx": 26.5,
+      "cy": 40.0,
+      "multiscale_support": [
+        2.0
+      ]
+    },
+    {
+      "id": 2,
+      "label": 3,
+      "x": 30,
+      "y": 30,
+      "w": 4,
+      "h": 21,
+      "area": 84,
+      "cx": 31.5,
+      "cy": 40.0,
+      "multiscale_support": [
+        2.0
+      ]
+    },
+    {
+      "id": 3,
+      "label": 4,
+      "x": 40,
+      "y": 30,
+      "w": 4,
+      "h": 21,
+      "area": 84,
+      "cx": 41.5,
+      "cy": 40.0,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 4,
+      "label": 5,
+      "x": 45,
+      "y": 30,
+      "w": 4,
+      "h": 21,
+      "area": 84,
+      "cx": 46.5,
+      "cy": 40.0,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "a": 0,
+      "b": 1,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "left_right": "right",
+      "left_right_gap": 6,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 10.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "left_right": "right",
+      "left_right_gap": 11,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 15.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "left_right": "right",
+      "left_right_gap": 6,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 10.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 11,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 15.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0
+    }
+  ],
+  "compatibility": [
+    {
+      "a": 0,
+      "b": 1,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": 0,
+      "b": 1,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "left_right": "right",
+      "left_right_gap": 6,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 10.0,
+      "scale_ratio": 1.0,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "left_right": "right",
+      "left_right_gap": 6,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 10.0,
+      "scale_ratio": 1.0,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 1,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 21,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 5.0,
+      "scale_ratio": 1.0,
+      "compatible": true,
+      "score": 0.6,
+      "reasons": [
+        "tall_aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "x0": 20,
+      "y0": 30,
+      "x1": 49,
+      "y1": 51,
+      "component_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "component_count": 5,
+      "area": 420
+    }
+  ],
+  "limitations": [
+    "Geometric grouping is not OCR or semantic recognition.",
+    "Upscaling does not create new source information.",
+    "Explicit relations may still be ambiguous for visually sparse structures."
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": "V9",
+  "method": "connected-component proximity graph",
+  "input": "00_isolated.png",
+  "input_size": [
+    140,
+    90
+  ],
+  "otsu_threshold": 0.0,
+  "repair": {
+    "horizontal_gap": 3,
+    "vertical_gap": 2
+  },
+  "graph": {
+    "max_horizontal_gap": 2,
+    "min_area": 2,
+    "rule_suppression_length": 12
+  },
+  "component_count": 3,
+  "group_count": 3,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 20,
+      "y": 20,
+      "w": 10,
+      "h": 51,
+      "area": 510,
+      "cx": 24.5,
+      "cy": 45.0
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 50,
+      "y": 20,
+      "w": 10,
+      "h": 51,
+      "area": 510,
+      "cx": 54.5,
+      "cy": 45.0
+    },
+    {
+      "id": 2,
+      "label": 3,
+      "x": 80,
+      "y": 20,
+      "w": 10,
+      "h": 51,
+      "area": 510,
+      "cx": 84.5,
+      "cy": 45.0
+    }
+  ],
+  "edges": [],
+  "groups": [
+    {
+      "x0": 20,
+      "y0": 20,
+      "x1": 30,
+      "y1": 71,
+      "component_ids": [
+        0
+      ],
+      "component_count": 1,
+      "area": 510
+    },
+    {
+      "x0": 50,
+      "y0": 20,
+      "x1": 60,
+      "y1": 71,
+      "component_ids": [
+        1
+      ],
+      "component_count": 1,
+      "area": 510
+    },
+    {
+      "x0": 80,
+      "y0": 20,
+      "x1": 90,
+      "y1": 71,
+      "component_ids": [
+        2
+      ],
+      "component_count": 1,
+      "area": 510
+    }
+  ],
+  "limitations": [
+    "Groups are geometric regions, not verified characters.",
+    "Nearby characters may merge; fragments may split.",
+    "No OCR or semantic interpretation is performed."
+  ]
+}

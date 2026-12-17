@@ -1,0 +1,1405 @@
+{
+  "schema": "ojos.benchmark_report.v1",
+  "benchmarks": [
+    {
+      "schema": "ojos.benchmark.v1",
+      "configuration": {
+        "name": "V9-h3-v2-g5",
+        "adapter": "ojos-v9",
+        "params": {
+          "h_gap": 3,
+          "v_gap": 2,
+          "graph_gap": 5,
+          "min_area": 2
+        }
+      },
+      "dataset": "benchmarks/v10-experimental/dataset",
+      "elapsed_seconds": {
+        "total": 0.15137761100004354,
+        "mean": 0.012614800916670296
+      },
+      "cases": [
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "00_isolated",
+          "difficulty": "easy",
+          "elapsed_seconds": 0.01156777799997144,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "01_nearby_independent",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.003906244000006609,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 4,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 4
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 2,
+            "incorrect_splits": 0,
+            "matched_components": 4
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 2,
+            "missing_regions": 4
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "02_related_structure",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.003444937999972808,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 1,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "03_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.04537833100005173,
+          "detection": {
+            "components": {
+              "precision": 0.028169014084507043,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 69,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 62,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 69,
+            "noise_regions": 62,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "04_horizontal_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.006292836000000079,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 3
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 1,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 1,
+            "noise_regions": 2,
+            "missing_regions": 3
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "05_vertical_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.004595379000022604,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 1,
+            "noise_regions": 1,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "06_dots_and_strokes",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.004267672000025868,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 0.75,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 1
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 4,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 1,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 1,
+            "noise_components": 1,
+            "noise_regions": 4,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "07_scale_2x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.0034357540000087283,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "08_scale_4x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.006069434000039564,
+          "detection": {
+            "components": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 2
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": null,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 0
+          },
+          "errors": {
+            "missing_components": 2,
+            "noise_components": 2,
+            "noise_regions": 2,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "09_text_like",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.004361250999977528,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 9,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 9
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "10_dense_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.05377997599998707,
+          "detection": {
+            "components": {
+              "precision": 0.02459016393442623,
+              "recall": 0.5,
+              "true_positives": 3,
+              "false_positives": 119,
+              "false_negatives": 3
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 65,
+              "false_negatives": 6
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 1,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 3,
+            "noise_components": 119,
+            "noise_regions": 65,
+            "missing_regions": 6
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "11_fragmented_structure",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.004278017999979511,
+          "detection": {
+            "components": {
+              "precision": 0.25,
+              "recall": 0.2,
+              "true_positives": 1,
+              "false_positives": 3,
+              "false_negatives": 4
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 1
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 1
+          },
+          "errors": {
+            "missing_components": 4,
+            "noise_components": 3,
+            "noise_regions": 2,
+            "missing_regions": 1
+          }
+        }
+      ]
+    },
+    {
+      "schema": "ojos.benchmark.v1",
+      "configuration": {
+        "name": "V9-optimized-tight-gap",
+        "adapter": "ojos-v9",
+        "params": {
+          "h_gap": 3,
+          "v_gap": 2,
+          "graph_gap": 2,
+          "min_area": 2
+        }
+      },
+      "dataset": "benchmarks/v10-experimental/dataset",
+      "elapsed_seconds": {
+        "total": 0.15015304600007084,
+        "mean": 0.012512753833339238
+      },
+      "cases": [
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "00_isolated",
+          "difficulty": "easy",
+          "elapsed_seconds": 0.003629202000013265,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "01_nearby_independent",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.003989908999983527,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 4,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 4,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 4
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "02_related_structure",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.003826015000015559,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 3,
+              "false_negatives": 1
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 1,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 3,
+            "missing_regions": 1
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "03_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.0412727400000108,
+          "detection": {
+            "components": {
+              "precision": 0.028169014084507043,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 69,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.029850746268656716,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 65,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 69,
+            "noise_regions": 65,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "04_horizontal_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.004737540999997236,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 1,
+            "noise_regions": 1,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "05_vertical_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.00453989699997237,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 1,
+            "noise_regions": 1,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "06_dots_and_strokes",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.004302042999995592,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 0.75,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 1
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 4,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 1,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 1,
+            "noise_components": 1,
+            "noise_regions": 4,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "07_scale_2x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.003487309999968602,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "08_scale_4x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.005833492000022034,
+          "detection": {
+            "components": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 2
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": null,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 0
+          },
+          "errors": {
+            "missing_components": 2,
+            "noise_components": 2,
+            "noise_regions": 2,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "09_text_like",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.005984838000017589,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 9,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 9,
+              "false_negatives": 3
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 0.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 3,
+            "matched_components": 9
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 9,
+            "missing_regions": 3
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "10_dense_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.06486181000002489,
+          "detection": {
+            "components": {
+              "precision": 0.02459016393442623,
+              "recall": 0.5,
+              "true_positives": 3,
+              "false_positives": 119,
+              "false_negatives": 3
+            },
+            "regions": {
+              "precision": 0.0297029702970297,
+              "recall": 0.5,
+              "true_positives": 3,
+              "false_positives": 98,
+              "false_negatives": 3
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 3,
+            "noise_components": 119,
+            "noise_regions": 98,
+            "missing_regions": 3
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "11_fragmented_structure",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.0036882490000493817,
+          "detection": {
+            "components": {
+              "precision": 0.25,
+              "recall": 0.2,
+              "true_positives": 1,
+              "false_positives": 3,
+              "false_negatives": 4
+            },
+            "regions": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "true_positives": 0,
+              "false_positives": 2,
+              "false_negatives": 1
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 1
+          },
+          "errors": {
+            "missing_components": 4,
+            "noise_components": 3,
+            "noise_regions": 2,
+            "missing_regions": 1
+          }
+        }
+      ]
+    },
+    {
+      "schema": "ojos.benchmark.v1",
+      "configuration": {
+        "name": "V10-experimental",
+        "adapter": "ojos-v10",
+        "params": {
+          "min_area": 2
+        }
+      },
+      "dataset": "benchmarks/v10-experimental/dataset",
+      "elapsed_seconds": {
+        "total": 0.07519625199989832,
+        "mean": 0.00626635433332486
+      },
+      "cases": [
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "00_isolated",
+          "difficulty": "easy",
+          "elapsed_seconds": 0.005532143999971595,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "01_nearby_independent",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.0056783910000035576,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 4,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 4,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 4
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "02_related_structure",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.004558123999970576,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 1,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "03_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.006212957999991886,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "04_horizontal_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.0060542310000073485,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "05_vertical_rule",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.006036594999955014,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "06_dots_and_strokes",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.004581217999998444,
+          "detection": {
+            "components": {
+              "precision": 0.75,
+              "recall": 0.75,
+              "true_positives": 3,
+              "false_positives": 1,
+              "false_negatives": 1
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 3
+          },
+          "errors": {
+            "missing_components": 1,
+            "noise_components": 1,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "07_scale_2x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.005160041000010551,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "08_scale_4x",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.011956266000026972,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 2,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 2
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "09_text_like",
+          "difficulty": "intermediate",
+          "elapsed_seconds": 0.005990265999969324,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 9,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 3,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 9
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "10_dense_noise",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.007826228999988416,
+          "detection": {
+            "components": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "true_positives": 4,
+              "false_positives": 2,
+              "false_negatives": 2
+            },
+            "regions": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "true_positives": 4,
+              "false_positives": 2,
+              "false_negatives": 2
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 4
+          },
+          "errors": {
+            "missing_components": 2,
+            "noise_components": 2,
+            "noise_regions": 2,
+            "missing_regions": 2
+          }
+        },
+        {
+          "schema": "ojos.evaluation.v1",
+          "case": "11_fragmented_structure",
+          "difficulty": "hard",
+          "elapsed_seconds": 0.005609789000004639,
+          "detection": {
+            "components": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 5,
+              "false_positives": 0,
+              "false_negatives": 0
+            },
+            "regions": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "true_positives": 1,
+              "false_positives": 0,
+              "false_negatives": 0
+            }
+          },
+          "grouping": {
+            "adjusted_rand_index": 1.0,
+            "incorrect_fusions": 0,
+            "incorrect_splits": 0,
+            "matched_components": 5
+          },
+          "errors": {
+            "missing_components": 0,
+            "noise_components": 0,
+            "noise_regions": 0,
+            "missing_regions": 0
+          }
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "configuration": "V9-h3-v2-g5",
+      "case_count": 12,
+      "total_elapsed_seconds": 0.15137761100004354,
+      "component_precision": 0.6293965981682444,
+      "component_recall": 0.7875,
+      "region_precision": 0.3958333333333333,
+      "region_recall": 0.4166666666666667,
+      "adjusted_rand_index": 0.6363636363636364,
+      "incorrect_fusions": 4,
+      "incorrect_splits": 1,
+      "missing_components": 10,
+      "noise_components": 196,
+      "missing_regions": 20,
+      "noise_regions": 140,
+      "by_difficulty": {
+        "easy": {
+          "case_count": 1,
+          "component_precision": 1.0,
+          "component_recall": 1.0,
+          "region_precision": 1.0,
+          "region_recall": 1.0
+        },
+        "intermediate": {
+          "case_count": 6,
+          "component_precision": 0.7916666666666666,
+          "component_recall": 0.7916666666666666,
+          "region_precision": 0.5,
+          "region_recall": 0.5
+        },
+        "hard": {
+          "case_count": 5,
+          "component_precision": 0.3605518356037867,
+          "component_recall": 0.74,
+          "region_precision": 0.15,
+          "region_recall": 0.2
+        }
+      }
+    },
+    {
+      "configuration": "V9-optimized-tight-gap",
+      "case_count": 12,
+      "total_elapsed_seconds": 0.15015304600007084,
+      "component_precision": 0.6293965981682444,
+      "component_recall": 0.7875,
+      "region_precision": 0.3799628097138072,
+      "region_recall": 0.5416666666666666,
+      "adjusted_rand_index": 0.7272727272727273,
+      "incorrect_fusions": 0,
+      "incorrect_splits": 5,
+      "missing_components": 10,
+      "noise_components": 196,
+      "missing_regions": 12,
+      "noise_regions": 185,
+      "by_difficulty": {
+        "easy": {
+          "case_count": 1,
+          "component_precision": 1.0,
+          "component_recall": 1.0,
+          "region_precision": 1.0,
+          "region_recall": 1.0
+        },
+        "intermediate": {
+          "case_count": 6,
+          "component_precision": 0.7916666666666666,
+          "component_recall": 0.7916666666666666,
+          "region_precision": 0.3333333333333333,
+          "region_recall": 0.3333333333333333
+        },
+        "hard": {
+          "case_count": 5,
+          "component_precision": 0.3605518356037867,
+          "component_recall": 0.74,
+          "region_precision": 0.3119107433131373,
+          "region_recall": 0.7
+        }
+      }
+    },
+    {
+      "configuration": "V10-experimental",
+      "case_count": 12,
+      "total_elapsed_seconds": 0.07519625199989832,
+      "component_precision": 0.9513888888888888,
+      "component_recall": 0.9513888888888888,
+      "region_precision": 0.9722222222222222,
+      "region_recall": 0.9722222222222222,
+      "adjusted_rand_index": 1.0,
+      "incorrect_fusions": 0,
+      "incorrect_splits": 0,
+      "missing_components": 3,
+      "noise_components": 3,
+      "missing_regions": 2,
+      "noise_regions": 2,
+      "by_difficulty": {
+        "easy": {
+          "case_count": 1,
+          "component_precision": 1.0,
+          "component_recall": 1.0,
+          "region_precision": 1.0,
+          "region_recall": 1.0
+        },
+        "intermediate": {
+          "case_count": 6,
+          "component_precision": 0.9583333333333334,
+          "component_recall": 0.9583333333333334,
+          "region_precision": 1.0,
+          "region_recall": 1.0
+        },
+        "hard": {
+          "case_count": 5,
+          "component_precision": 0.9333333333333333,
+          "component_recall": 0.9333333333333333,
+          "region_precision": 0.9333333333333333,
+          "region_recall": 0.9333333333333333
+        }
+      }
+    }
+  ]
+}

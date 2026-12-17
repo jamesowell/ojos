@@ -51,6 +51,21 @@ def main():
             "graph_gap": args.graph_gap,
             "min_area": args.min_area,
         },
+    }, {
+        "name": "V9-optimized-tight-gap",
+        "adapter": "ojos-v9",
+        "params": {
+            "h_gap": args.h_gap,
+            "v_gap": args.v_gap,
+            "graph_gap": 2,
+            "min_area": args.min_area,
+        },
+    }, {
+        "name": "V10-experimental",
+        "adapter": "ojos-v10",
+        "params": {
+            "min_area": args.min_area,
+        },
     }]
     benchmark_results = benchmark_configurations(args.dataset, configurations)
     output = Path(args.output)

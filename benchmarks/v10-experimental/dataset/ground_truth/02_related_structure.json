@@ -1,0 +1,55 @@
+{
+  "schema": "ojos.ground_truth.v1",
+  "id": "02_related_structure",
+  "difficulty": "intermediate",
+  "image": "../images/02_related_structure.png",
+  "size": [
+    100,
+    100
+  ],
+  "components": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        20,
+        29,
+        79
+      ]
+    },
+    {
+      "id": 1,
+      "box": [
+        34,
+        20,
+        43,
+        79
+      ]
+    },
+    {
+      "id": 2,
+      "box": [
+        48,
+        20,
+        57,
+        79
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "box": [
+        20,
+        20,
+        57,
+        79
+      ],
+      "component_ids": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

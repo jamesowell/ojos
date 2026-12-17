@@ -1,0 +1,119 @@
+{
+  "version": "V9",
+  "method": "connected-component proximity graph",
+  "input": "05_vertical_rule.png",
+  "input_size": [
+    140,
+    100
+  ],
+  "otsu_threshold": 0.0,
+  "repair": {
+    "horizontal_gap": 3,
+    "vertical_gap": 2
+  },
+  "graph": {
+    "max_horizontal_gap": 2,
+    "min_area": 2,
+    "rule_suppression_length": 12
+  },
+  "component_count": 4,
+  "group_count": 4,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 70,
+      "y": 10,
+      "w": 2,
+      "h": 82,
+      "area": 164,
+      "cx": 70.5,
+      "cy": 50.5
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 45,
+      "y": 20,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 49.5,
+      "cy": 25.0
+    },
+    {
+      "id": 2,
+      "label": 3,
+      "x": 45,
+      "y": 35,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 49.5,
+      "cy": 40.0
+    },
+    {
+      "id": 3,
+      "label": 4,
+      "x": 45,
+      "y": 50,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 49.5,
+      "cy": 55.0
+    }
+  ],
+  "edges": [],
+  "groups": [
+    {
+      "x0": 45,
+      "y0": 20,
+      "x1": 55,
+      "y1": 31,
+      "component_ids": [
+        1
+      ],
+      "component_count": 1,
+      "area": 110
+    },
+    {
+      "x0": 45,
+      "y0": 35,
+      "x1": 55,
+      "y1": 46,
+      "component_ids": [
+        2
+      ],
+      "component_count": 1,
+      "area": 110
+    },
+    {
+      "x0": 45,
+      "y0": 50,
+      "x1": 55,
+      "y1": 61,
+      "component_ids": [
+        3
+      ],
+      "component_count": 1,
+      "area": 110
+    },
+    {
+      "x0": 70,
+      "y0": 10,
+      "x1": 72,
+      "y1": 92,
+      "component_ids": [
+        0
+      ],
+      "component_count": 1,
+      "area": 164
+    }
+  ],
+  "limitations": [
+    "Groups are geometric regions, not verified characters.",
+    "Nearby characters may merge; fragments may split.",
+    "No OCR or semantic interpretation is performed."
+  ]
+}

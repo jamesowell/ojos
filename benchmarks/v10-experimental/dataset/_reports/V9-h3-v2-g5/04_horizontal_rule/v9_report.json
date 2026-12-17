@@ -1,0 +1,114 @@
+{
+  "version": "V9",
+  "method": "connected-component proximity graph",
+  "input": "04_horizontal_rule.png",
+  "input_size": [
+    140,
+    100
+  ],
+  "otsu_threshold": 0.0,
+  "repair": {
+    "horizontal_gap": 3,
+    "vertical_gap": 2
+  },
+  "graph": {
+    "max_horizontal_gap": 5,
+    "min_area": 2,
+    "rule_suppression_length": 12
+  },
+  "component_count": 4,
+  "group_count": 2,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 20,
+      "y": 45,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 24.5,
+      "cy": 50.0
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 35,
+      "y": 45,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 39.5,
+      "cy": 50.0
+    },
+    {
+      "id": 2,
+      "label": 3,
+      "x": 50,
+      "y": 45,
+      "w": 10,
+      "h": 11,
+      "area": 110,
+      "cx": 54.5,
+      "cy": 50.0
+    },
+    {
+      "id": 3,
+      "label": 4,
+      "x": 10,
+      "y": 70,
+      "w": 1,
+      "h": 3,
+      "area": 3,
+      "cx": 10.0,
+      "cy": 71.0
+    }
+  ],
+  "edges": [
+    {
+      "a": 0,
+      "b": 1,
+      "gap": 5,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "gap": 5,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    }
+  ],
+  "groups": [
+    {
+      "x0": 10,
+      "y0": 70,
+      "x1": 11,
+      "y1": 73,
+      "component_ids": [
+        3
+      ],
+      "component_count": 1,
+      "area": 3
+    },
+    {
+      "x0": 20,
+      "y0": 45,
+      "x1": 60,
+      "y1": 56,
+      "component_ids": [
+        0,
+        1,
+        2
+      ],
+      "component_count": 3,
+      "area": 330
+    }
+  ],
+  "limitations": [
+    "Groups are geometric regions, not verified characters.",
+    "Nearby characters may merge; fragments may split.",
+    "No OCR or semantic interpretation is performed."
+  ]
+}

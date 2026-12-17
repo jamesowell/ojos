@@ -11,3 +11,7 @@ It performs a geometric pipeline:
 6. Export region groups, candidate crops, and a JSON report.
 
 V7 and V8 are preserved under `archive/` for historical study.
+
+An experimental V10 architecture is documented in
+[`v10-relations-and-multiscale.md`](v10-relations-and-multiscale.md). V10 is
+opt-in and does not replace V9 as the main implementation.

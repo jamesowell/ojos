@@ -2,7 +2,7 @@ import json
 
 from PIL import Image
 
-from ojos.evaluator.benchmark import benchmark_v9
+from ojos.evaluator.benchmark import benchmark_v9, benchmark_v10
 from ojos.evaluator.evaluator import adjusted_rand_index, evaluate
 from ojos.evaluator.ground_truth import box_iou, greedy_match
 from ojos.evaluator.synthetic_dataset import generate_dataset
@@ -124,3 +124,12 @@ def test_v9_benchmark_runs_real_cases(tmp_path):
     assert (report_dir / "benchmark.txt").exists()
     assert payload["summaries"][0]["configuration"] == "V9-default"
     assert "V9-default" in text
+
+
+def test_v10_benchmark_runs_without_ground_truth_inference(tmp_path):
+    dataset = generate_dataset(tmp_path / "dataset")
+    results = benchmark_v10(dataset)
+
+    assert len(results) == 1
+    assert len(results[0]["cases"]) == 12
+    assert results[0]["configuration"]["name"] == "V10-experimental"

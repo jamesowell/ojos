@@ -43,6 +43,14 @@ python -m ojos image.png --out ojos_output
 
 The generated report is written to `ojos_output/v9_report.json`.
 
+Run the experimental V10 pipeline explicitly:
+
+```bash
+ojos image.png --out ojos_v10_output --engine v10
+```
+
+V10 writes `v10_report.json` and keeps V9 unchanged as the default.
+
 ## Repository layout
 
 - `src/ojos/` - V9 implementation and command-line interface

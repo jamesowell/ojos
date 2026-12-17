@@ -1,0 +1,85 @@
+{
+  "version": "V10",
+  "method": "explicit spatial relations and conservative structural grouping",
+  "input": "03_noise.png",
+  "input_size": [
+    140,
+    100
+  ],
+  "otsu_threshold": 128.0,
+  "detection": {
+    "scales": {
+      "0.5": 2,
+      "1.0": 2,
+      "2.0": 73
+    },
+    "rule_suppression_length": 12,
+    "min_area": 2
+  },
+  "component_count": 2,
+  "group_count": 2,
+  "components": [
+    {
+      "id": 0,
+      "label": 22,
+      "x": 80,
+      "y": 29,
+      "w": 10,
+      "h": 12,
+      "area": 102,
+      "cx": 84.51960784313725,
+      "cy": 34.5,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 1,
+      "label": 24,
+      "x": 30,
+      "y": 30,
+      "w": 10,
+      "h": 10,
+      "area": 100,
+      "cx": 34.5,
+      "cy": 34.5,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    }
+  ],
+  "relations": [],
+  "compatibility": [],
+  "edges": [],
+  "groups": [
+    {
+      "x0": 30,
+      "y0": 30,
+      "x1": 40,
+      "y1": 40,
+      "component_ids": [
+        1
+      ],
+      "component_count": 1,
+      "area": 100
+    },
+    {
+      "x0": 80,
+      "y0": 29,
+      "x1": 90,
+      "y1": 41,
+      "component_ids": [
+        0
+      ],
+      "component_count": 1,
+      "area": 102
+    }
+  ],
+  "limitations": [
+    "Geometric grouping is not OCR or semantic recognition.",
+    "Upscaling does not create new source information.",
+    "Explicit relations may still be ambiguous for visually sparse structures."
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "version": "V10",
+  "method": "explicit spatial relations and conservative structural grouping",
+  "input": "10_dense_noise.png",
+  "input_size": [
+    100,
+    80
+  ],
+  "otsu_threshold": 0.0,
+  "detection": {
+    "scales": {
+      "0.5": 6,
+      "1.0": 6,
+      "2.0": 151
+    },
+    "rule_suppression_length": 12,
+    "min_area": 2
+  },
+  "component_count": 6,
+  "group_count": 6,
+  "components": [
+    {
+      "id": 0,
+      "label": 23,
+      "x": 20,
+      "y": 19,
+      "w": 7,
+      "h": 8,
+      "area": 39,
+      "cx": 22.58974358974359,
+      "cy": 22.46153846153846,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 1,
+      "label": 24,
+      "x": 30,
+      "y": 19,
+      "w": 6,
+      "h": 7,
+      "area": 37,
+      "cx": 32.486486486486484,
+      "cy": 22.405405405405407,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 2,
+      "label": 30,
+      "x": 40,
+      "y": 20,
+      "w": 6,
+      "h": 6,
+      "area": 36,
+      "cx": 42.5,
+      "cy": 22.5,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 3,
+      "label": 59,
+      "x": 20,
+      "y": 34,
+      "w": 7,
+      "h": 8,
+      "area": 39,
+      "cx": 22.71794871794872,
+      "cy": 37.46153846153846,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 4,
+      "label": 60,
+      "x": 30,
+      "y": 34,
+      "w": 6,
+      "h": 7,
+      "area": 37,
+      "cx": 32.54054054054054,
+      "cy": 37.4054054054054,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "id": 5,
+      "label": 61,
+      "x": 39,
+      "y": 35,
+      "w": 8,
+      "h": 6,
+      "area": 40,
+      "cx": 42.5,
+      "cy": 37.65,
+      "multiscale_support": [
+        0.5,
+        2.0
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "a": 0,
+      "b": 3,
+      "left_right": "overlap",
+      "left_right_gap": 0,
+      "above_below": "below",
+      "above_below_gap": 7,
+      "horizontal_overlap": 7,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 1.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": true,
+      "containment": "none",
+      "relative_distance": 15.001,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 7,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 9.897,
+      "scale_ratio": 1.143
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "below",
+      "above_below_gap": 7,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 17.954,
+      "scale_ratio": 1.143
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "left_right": "right",
+      "left_right_gap": 12,
+      "above_below": "below",
+      "above_below_gap": 8,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 25.042,
+      "scale_ratio": 1.333
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "above",
+      "above_below_gap": 8,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 17.947,
+      "scale_ratio": 1.143
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 7,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 9.823,
+      "scale_ratio": 1.143
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "left_right": "right",
+      "left_right_gap": 12,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 6,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 19.783,
+      "scale_ratio": 1.333
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "left_right": "overlap",
+      "left_right_gap": 0,
+      "above_below": "below",
+      "above_below_gap": 8,
+      "horizontal_overlap": 6,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 1.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": true,
+      "containment": "none",
+      "relative_distance": 15.0,
+      "scale_ratio": 1.0
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "below",
+      "above_below_gap": 9,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 18.239,
+      "scale_ratio": 1.167
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "left_right": "right",
+      "left_right_gap": 4,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 6,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 10.014,
+      "scale_ratio": 1.167
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "left_right": "right",
+      "left_right_gap": 3,
+      "above_below": "overlap",
+      "above_below_gap": 0,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 6,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 1.0,
+      "horizontal_alignment": true,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 9.962,
+      "scale_ratio": 1.167
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "left_right": "right",
+      "left_right_gap": 4,
+      "above_below": "above",
+      "above_below_gap": 8,
+      "horizontal_overlap": 0,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 0.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": false,
+      "containment": "none",
+      "relative_distance": 17.927,
+      "scale_ratio": 1.167
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "left_right": "overlap",
+      "left_right_gap": 0,
+      "above_below": "above",
+      "above_below_gap": 9,
+      "horizontal_overlap": 6,
+      "vertical_overlap": 0,
+      "horizontal_overlap_ratio": 1.0,
+      "vertical_overlap_ratio": 0.0,
+      "horizontal_alignment": false,
+      "vertical_alignment": true,
+      "containment": "none",
+      "relative_distance": 15.15,
+      "scale_ratio": 1.0
+    }
+  ],
+  "compatibility": [
+    {
+      "a": 0,
+      "b": 3,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_horizontal_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "compatible": false,
+      "score": 0.35,
+      "reasons": [
+        "aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "compatible": false,
+      "score": 0.05,
+      "reasons": [
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "compatible": false,
+      "score": 0.05,
+      "reasons": [
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "compatible": false,
+      "score": 0.05,
+      "reasons": [
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "compatible": false,
+      "score": 0.35,
+      "reasons": [
+        "aligned_horizontal_neighbors",
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_horizontal_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "compatible": false,
+      "score": 0.05,
+      "reasons": [
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_vertical_overlap",
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "compatible": false,
+      "score": 0.05,
+      "reasons": [
+        "shared_multiscale_evidence"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "compatible": false,
+      "score": 0.15,
+      "reasons": [
+        "strong_horizontal_overlap",
+        "shared_multiscale_evidence"
+      ]
+    }
+  ],
+  "edges": [],
+  "groups": [
+    {
+      "x0": 20,
+      "y0": 19,
+      "x1": 27,
+      "y1": 27,
+      "component_ids": [
+        0
+      ],
+      "component_count": 1,
+      "area": 39
+    },
+    {
+      "x0": 20,
+      "y0": 34,
+      "x1": 27,
+      "y1": 42,
+      "component_ids": [
+        3
+      ],
+      "component_count": 1,
+      "area": 39
+    },
+    {
+      "x0": 30,
+      "y0": 19,
+      "x1": 36,
+      "y1": 26,
+      "component_ids": [
+        1
+      ],
+      "component_count": 1,
+      "area": 37
+    },
+    {
+      "x0": 30,
+      "y0": 34,
+      "x1": 36,
+      "y1": 41,
+      "component_ids": [
+        4
+      ],
+      "component_count": 1,
+      "area": 37
+    },
+    {
+      "x0": 39,
+      "y0": 35,
+      "x1": 47,
+      "y1": 41,
+      "component_ids": [
+        5
+      ],
+      "component_count": 1,
+      "area": 40
+    },
+    {
+      "x0": 40,
+      "y0": 20,
+      "x1": 46,
+      "y1": 26,
+      "component_ids": [
+        2
+      ],
+      "component_count": 1,
+      "area": 36
+    }
+  ],
+  "limitations": [
+    "Geometric grouping is not OCR or semantic recognition.",
+    "Upscaling does not create new source information.",
+    "Explicit relations may still be ambiguous for visually sparse structures."
+  ]
+}

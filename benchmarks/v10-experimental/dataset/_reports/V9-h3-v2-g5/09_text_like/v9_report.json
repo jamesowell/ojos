@@ -1,0 +1,212 @@
+{
+  "version": "V9",
+  "method": "connected-component proximity graph",
+  "input": "09_text_like.png",
+  "input_size": [
+    150,
+    80
+  ],
+  "otsu_threshold": 0.0,
+  "repair": {
+    "horizontal_gap": 3,
+    "vertical_gap": 2
+  },
+  "graph": {
+    "max_horizontal_gap": 5,
+    "min_area": 2,
+    "rule_suppression_length": 12
+  },
+  "component_count": 9,
+  "group_count": 3,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 15,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 18.0,
+      "cy": 40.5
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 26,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 29.0,
+      "cy": 40.5
+    },
+    {
+      "id": 2,
+      "label": 3,
+      "x": 37,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 40.0,
+      "cy": 40.5
+    },
+    {
+      "id": 3,
+      "label": 4,
+      "x": 58,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 61.0,
+      "cy": 40.5
+    },
+    {
+      "id": 4,
+      "label": 5,
+      "x": 69,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 72.0,
+      "cy": 40.5
+    },
+    {
+      "id": 5,
+      "label": 6,
+      "x": 80,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 83.0,
+      "cy": 40.5
+    },
+    {
+      "id": 6,
+      "label": 7,
+      "x": 101,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 104.0,
+      "cy": 40.5
+    },
+    {
+      "id": 7,
+      "label": 8,
+      "x": 112,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 115.0,
+      "cy": 40.5
+    },
+    {
+      "id": 8,
+      "label": 9,
+      "x": 123,
+      "y": 25,
+      "w": 7,
+      "h": 32,
+      "area": 224,
+      "cx": 126.0,
+      "cy": 40.5
+    }
+  ],
+  "edges": [
+    {
+      "a": 0,
+      "b": 1,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "gap": 4,
+      "vertical_overlap": 1.0,
+      "normalized_center_delta": 0.0
+    }
+  ],
+  "groups": [
+    {
+      "x0": 15,
+      "y0": 25,
+      "x1": 44,
+      "y1": 57,
+      "component_ids": [
+        0,
+        1,
+        2
+      ],
+      "component_count": 3,
+      "area": 672
+    },
+    {
+      "x0": 58,
+      "y0": 25,
+      "x1": 87,
+      "y1": 57,
+      "component_ids": [
+        3,
+        4,
+        5
+      ],
+      "component_count": 3,
+      "area": 672
+    },
+    {
+      "x0": 101,
+      "y0": 25,
+      "x1": 130,
+      "y1": 57,
+      "component_ids": [
+        6,
+        7,
+        8
+      ],
+      "component_count": 3,
+      "area": 672
+    }
+  ],
+  "limitations": [
+    "Groups are geometric regions, not verified characters.",
+    "Nearby characters may merge; fragments may split.",
+    "No OCR or semantic interpretation is performed."
+  ]
+}

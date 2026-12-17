@@ -1,0 +1,75 @@
+{
+  "version": "V9",
+  "method": "connected-component proximity graph",
+  "input": "08_scale_4x.png",
+  "input_size": [
+    320,
+    200
+  ],
+  "otsu_threshold": 0.0,
+  "repair": {
+    "horizontal_gap": 3,
+    "vertical_gap": 2
+  },
+  "graph": {
+    "max_horizontal_gap": 2,
+    "min_area": 2,
+    "rule_suppression_length": 16
+  },
+  "component_count": 2,
+  "group_count": 2,
+  "components": [
+    {
+      "id": 0,
+      "label": 1,
+      "x": 40,
+      "y": 40,
+      "w": 1,
+      "h": 82,
+      "area": 82,
+      "cx": 40.0,
+      "cy": 80.5
+    },
+    {
+      "id": 1,
+      "label": 2,
+      "x": 88,
+      "y": 40,
+      "w": 1,
+      "h": 82,
+      "area": 82,
+      "cx": 88.0,
+      "cy": 80.5
+    }
+  ],
+  "edges": [],
+  "groups": [
+    {
+      "x0": 40,
+      "y0": 40,
+      "x1": 41,
+      "y1": 122,
+      "component_ids": [
+        0
+      ],
+      "component_count": 1,
+      "area": 82
+    },
+    {
+      "x0": 88,
+      "y0": 40,
+      "x1": 89,
+      "y1": 122,
+      "component_ids": [
+        1
+      ],
+      "component_count": 1,
+      "area": 82
+    }
+  ],
+  "limitations": [
+    "Groups are geometric regions, not verified characters.",
+    "Nearby characters may merge; fragments may split.",
+    "No OCR or semantic interpretation is performed."
+  ]
+}
